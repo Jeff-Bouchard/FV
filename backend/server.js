@@ -14,4 +14,4 @@ app.post('/validate', upload.single('file'), (req, res) => {
   fv.on('close', () => res.send(output));
 });
 
-app.listen(8086, () => console.log('Backend running on :8086'));
+app.listen(52888, () => console.log("Backend running on :52888"));

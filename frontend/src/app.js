@@ -10,7 +10,7 @@ function App() {
     setLoading(true);
     const formData = new FormData();
     formData.append('file', file);
-    const res = await fetch('/validate', { method: 'POST', body: formData });
+    const res = await fetch("http://localhost:52888/validate", { method: 'POST', body: formData });
     const txt = await res.text();
     setResult(txt);
     setLoading(false);
